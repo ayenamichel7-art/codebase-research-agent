@@ -46,3 +46,6 @@
 ## Development & Testing
 - **Seed Data**: Run `python manage.py seed_data` to populate the DB with complex multi-step reasoning examples.
 - **Security Scan**: The project is pre-scanned with Snyk for common vulnerabilities.
+
+## Video Walkthrough
+You can watch the technical demonstration of the agent here: [Project Walkthrough - Ayena Michel](https://drive.google.com/file/d/1b5yEEkxxsn3Hkn7lg1CJCI5j3S0L1MSz/view?usp=sharing)
